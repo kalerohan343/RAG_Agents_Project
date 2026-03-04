@@ -1,0 +1,13 @@
+langchain-groq
+faiss-cpu
+crewai
+crewai-tools
+google-search-results
+pypdf
+python-dotenv
+sentence-transformers
+huggingface
+setuptools
+langchain-community
+langchain-huggingface
+
